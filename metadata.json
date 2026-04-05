@@ -1,0 +1,7 @@
+{
+  "name": "Remix: English for Kids: Starters \u0026 Movers",
+  "description": "A fun and interactive English vocabulary learning app for primary school students preparing for Cambridge exams.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

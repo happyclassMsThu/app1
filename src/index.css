@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #4C1D95; /* dark purple */
+  --color-secondary: #FBCFE8; /* pastel pink */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-800 font-sans;
+  }
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-8 py-4 rounded-3xl font-bold text-xl shadow-lg hover:scale-105 transition-transform active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-primary px-8 py-4 rounded-3xl font-bold text-xl shadow-md hover:scale-105 transition-transform active:scale-95;
+}
+
+.card {
+  @apply bg-white border-4 border-secondary rounded-3xl p-6 shadow-sm hover:shadow-md transition-shadow;
+}
